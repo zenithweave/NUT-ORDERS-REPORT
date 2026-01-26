@@ -19,7 +19,11 @@ const SHOPIFY_ADMIN_ACCESS_TOKEN = process.env.SHOPIFY_ADMIN_ACCESS_TOKEN;
 // Verify required environment variables
 if (!SHOPIFY_SHOP_NAME || !SHOPIFY_ADMIN_ACCESS_TOKEN) {
   console.error('❌ Missing required environment variables');
-  process.exit(1);
+  console.error('Please set SHOPIFY_SHOP_NAME and SHOPIFY_ADMIN_ACCESS_TOKEN');
+  // Don't exit in production, just log the error
+  if (process.env.NODE_ENV !== 'production') {
+    process.exit(1);
+  }
 }
 
 // Serve dashboard as main page
