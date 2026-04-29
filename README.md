@@ -37,3 +37,6 @@ npm start
 ## Deployment
 
 This app is configured for Railway deployment. Push to GitHub and connect to Railway.
+
+
+<!-- railway-source: zenithweave (migrated 2026-04-29T09:09:19.988Z) -->
